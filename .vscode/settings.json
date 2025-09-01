@@ -1,0 +1,7 @@
+{
+  "java.project.sourcePaths": ["src"],
+  "java.project.outputPath": "bin",
+  "editor.defaultFormatter": "RudraPatel.prettier-plugin-java-vscode",
+  "editor.tabSize": 2,
+  "java.project.referencedLibraries": ["lib/**/*.jar"]
+}
